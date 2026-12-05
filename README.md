@@ -9,9 +9,11 @@ The ReTerminal Sticky customized for my needs.
 - A fully functional e-reader
 - An SD card storage solution.
 - The ability to send books through Wi-Fi
-- Anki support
 - Snake game
 
 # To-Do 
 - Write the firmware for the e-reader
 - Epub support
+
+# Future Goals
+- Anki support (It's going to take alot of time.)
