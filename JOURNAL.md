@@ -6,11 +6,11 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/nhmj6jlaik9vgkfg7ed0t546)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A small portable E-reader with an E-ink display powered by an ESP32.                                This project is going to be mainly software.
+> A small portable E-reader powered by an ESP32. This project is going to be mainly software. I'm taking the reTerminal sticky and coding it according to my needs.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 8h | 2 |
+| Week 4 | Tier 2 | 1h | 2 |
 
 ## Contents
 
@@ -21,7 +21,7 @@
 
 ### 2026-10-31: After much research and work, I have decided to use the Seeed XIAO 4.26 display with its controller board, which has an ESP32, and use the open book project as a starting point for my work. I am going
 
-**4.5h**
+**0.5h** _(4.5h logged, adjusted by a reviewer)_
 
 After much research and work, I have decided to use the Seeed XIAO 4.26 display with its controller board, which has an ESP32, and use the open book project as a starting point for my work. I am going to solder an SD card reader
 ![screenshot_2026-10-31-141842](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/7cf2655d7e9ed9262ecb009645c02bb32e7d18ab42372a952303bddd16c9162b.png)
@@ -36,7 +36,7 @@ After much research and work, I have decided to use the Seeed XIAO 4.26 display 
 
 ### 2026-11-01: ![screenshot_2026-11-01-184233](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/9527b85416b3c007e4ad15d811f38a84df73559018a0ffbef6d385fd8df9a434.png)
 
-**3.5h**
+**0.5h** _(3.5h logged, adjusted by a reviewer)_
 
 ![screenshot_2026-11-01-184233](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/9527b85416b3c007e4ad15d811f38a84df73559018a0ffbef6d385fd8df9a434.png)
 
