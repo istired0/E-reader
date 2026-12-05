@@ -17,7 +17,7 @@
 1. [2026-10-31: After much research and work, I have decided to use the Seeed XIAO 4.26 display with its controller board, which has an ESP32, and use the open book project as a starting point for my work. I am going](#2026-10-31-after-much-research-and-work-i-have-decided-to-us)
 2. [2026-11-01: ![screenshot_2026-11-01-184233](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/9527b85416b3c007e4ad15d811f38a84df73559018a0ffbef6d385fd8df9a434.png)](#2026-11-01-screenshot2026-11-01-184233httpshalflifehackclub-)
 3. [2026-12-05: Decided to switch to the reTerminal sticky as it offers insane value for the price.](#2026-12-05-decided-to-switch-to-the-reterminal-sticky-as-it-)
-4. [2026-12-05: Looked at several pre-made firmwares to understand how the thing works, mainly crosspoint and crossplay. Then, I had to find the drivers for it; luckily, they are provided by Freeink.](#2026-12-05-looked-at-several-pre-made-firmwares-to-understan)
+4. [2026-12-05: Looked at several pre-made firmwares to understand how the thing works, to be honest, using Claude since I would not be able to understand it by myself, mainly Crosspoint and Crossplay. Then, I had to](#2026-12-05-looked-at-several-pre-made-firmwares-to-understan)
 
 ## Design
 
@@ -64,11 +64,11 @@ I'm going to make it a case cuz I really hate bright colors. I have started writ
 
 ![image](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/835e4d8db6bee4f44c252061ca8153092ded64e8b1e4207d3e22bdca2bb3a790.png)
 
-### 2026-12-05: Looked at several pre-made firmwares to understand how the thing works, mainly crosspoint and crossplay. Then, I had to find the drivers for it; luckily, they are provided by Freeink.
+### 2026-12-05: Looked at several pre-made firmwares to understand how the thing works, to be honest, using Claude since I would not be able to understand it by myself, mainly Crosspoint and Crossplay. Then, I had to
 
 **3h**
 
-Looked at several pre-made firmwares to understand how the thing works, mainly crosspoint and crossplay. Then, I had to find the drivers for it; luckily, they are provided by Freeink.
+Looked at several pre-made firmwares to understand how the thing works, to be honest, using Claude since I would not be able to understand it by myself, mainly Crosspoint and Crossplay. Then, I had to find the drivers for it; luckily, they are provided by Freeink.
 Made a simulator for it to actually see what's happening and be able to find what needs improvement.
 
 ![screenshot_2026-12-05-180256](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/68771a48a967c3f74c83fa7ab58cb0d2e3b0feefa3ac30c9d1edf1caae5bab4c.png)
