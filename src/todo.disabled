@@ -1,0 +1,113 @@
+#include "WString.h"
+#include "esp32-hal.h"
+#include <Arduino.h>
+#include <Seeed_GFX.h>
+#include <cstddef>
+#include <sys/types.h>
+
+Seeed_GFX display(Seeed_Product::Seeed-ePaper_4INCH26);
+
+int key1 = 2;
+int key2 = 3;
+int key3 = 5;
+
+bool lastKey1State = HIGH;
+bool lastKey2State = HIGH;
+bool lastKey3State = HIGH;
+
+struct Task{
+  const char *text;
+  bool done;
+};
+Task tasks[] = {
+  {"Drink Water", false},
+  {"Study", true}
+};
+
+const size_t n_tasks = sizeof(tasks) / sizeof(tasks[0]);
+size_t selectedTask = 0;
+bool needsupdate = true;
+
+void list(){
+  display.fillScreen(TFT_WHITE);
+  display.setTextColor(TFT_BLACK);
+  display.setTextSize(4);
+  display.setCursor(30,40);
+  display.drawString("To-do-list");
+  display.setTextSize(3);
+
+  int y = 90;
+  for(size_t i = 0; i<n_tasks; i++){
+    String row;
+    row += (i == selectedTask) ? "> " : "  ";
+
+    row += tasks[i].done ? "[X]" : "[ ]";
+
+    row += tasks[i].text;
+
+    display.drawString(row, 35, y);
+
+    y += 30;
+
+  }
+
+  display.update();
+  needsupdate = false;
+}
+
+void buttons(){
+  bool key1State = digitalRead(key1);
+  bool key2State = digitalRead(key2);
+  bool key3State = digitalRead(key3);
+
+  if (key1State != lastKey1State) {
+    if (key1State == LOW) {
+      selectedTask = (selectedTask + 1) % n_tasks;
+
+      needsupdate = true;
+    }
+    lastKey1State = key1State;
+    delay(50);
+  }
+
+  if (key2State != lastKey2State) {
+    if (key1State == LOW) {
+      Serial.println("KEY1 (GPIO3) pressed!");
+    } else {
+      Serial.println("KEY1 (GPIO3) released!");
+    }
+    lastKey2State = key2State;
+    delay(50);
+  }
+
+  if (key3State != lastKey3State) {
+    if (key3State == LOW) {
+      Serial.println("KEY2 (GPIO5) pressed!");
+    } else {
+      Serial.println("KEY2 (GPIO5) released!");
+    }
+    lastKey3State = key3State;
+    delay(50);
+  }
+
+  delay(10);
+}
+
+void setup() {
+
+  Serial.begin(115200);
+
+  pinMode(key1, INPUT_PULLUP);
+  pinMode(key2, INPUT_PULLUP);
+  pinMode(key3, INPUT_PULLUP);
+
+  lastKey1State = digitalRead(key1);
+  lastKey2State = digitalRead(key2);
+  lastKey3State = digitalRead(key3);
+
+}
+
+void loop() {
+
+  delay(1000);
+}
