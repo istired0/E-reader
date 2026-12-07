@@ -15,7 +15,7 @@ Ever since I got my first phone, I feel like I have been reading less and less a
 - Snake game
 
 # Dependency
-- <a href="https://github.com/Free-Ink/freeink-sdk/tree/fe8d01fd4ceaa18fa60f9eed5d2577f25d7103d8">
+- <a href="https://github.com/Free-Ink/freeink-sdk/tree/fe8d01fd4ceaa18fa60f9eed5d2577f25d7103d8"> FreeInkSDK
 # To-Do 
 - ~~Write the firmware for the e-reader~~
 
