@@ -1,7 +1,10 @@
 # E-reader
 A custom-built, ESP32-based e-reader. The project aims to create a compact, standalone reading device with local book storage, physical controls, and a custom-designed enclosure.
 
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/23d62816-5f5a-4cc6-b413-3a3334d5e14c" />
+
+<img width="764" height="749" alt="Screenshot 2026-12-20 173816" src="https://github.com/user-attachments/assets/bd0a8ccf-e880-4fe0-9d87-ce15edc99791" />
+<img width="710" height="739" alt="Screenshot 2026-12-20 173920" src="https://github.com/user-attachments/assets/bfeb0b01-914e-4b5e-8e9f-638711931891" />
+### This is how the firmware should look 
 <img width="488" height="807" alt="screenshot_2026-12-07-183421" src="https://github.com/user-attachments/assets/1971cf9c-07f8-4e57-8d13-14a5d9c80576" />
 
 # Why I made it
