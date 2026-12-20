@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/q1feh7lmaiz2j20f3g4515nq)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> A minimal custom designed e-reader
+> A custom-built, ESP32-based e-reader. The project aims to create a compact, standalone reading device with local book storage, physical controls, and a custom-designed enclosure
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
