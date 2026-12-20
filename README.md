@@ -23,7 +23,7 @@ The firmware flashed into the MC board translates .txt files into content, which
 # Features
 - A fully functional e-reader
 - An SD card storage solution.
-- Long battery life
+- Long battery life (2 to 3 weeks approximately)
 
 
 # To-Do 
@@ -32,5 +32,5 @@ The firmware flashed into the MC board translates .txt files into content, which
 # Future Goals
 - Anki support (It's going to take a lot of time.)
 - A to-do list.
-- Epub support
+- EPUB support
 - The ability to send books through Wi-Fi
