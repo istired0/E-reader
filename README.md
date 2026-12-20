@@ -25,7 +25,21 @@ The firmware flashed into the MC board translates .txt files into content, which
 - An SD card storage solution.
 - Long battery life (2 to 3 weeks approximately)
 
+# BOM
 
+| Item | Quantity | Supplier | Unit Price | Total |
+|:---|:---:|:---|---:|---:|
+| [E-Ink Display (4.26")](https://www.seeedstudio.com/4-26-Monochrome-SPI-ePaper-Display-p-6398.html) | 1 | Seeed Studio | $15.90 | $15.90 |
+| [XIAO ePaper Display Board EE05](https://www.seeedstudio.com/XIAO-ePaper-Display-Board-EE05-p-6755.html) | 1 | Seeed Studio | $9.90 | $9.90 |
+| [microSD Card Reader](https://www.aliexpress.com/item/1005013478897486.html) | 1 | AliExpress | $1.24 | $1.24 |
+| [LiPo Battery](https://almotakmelah.com/Products/Details/2605) | 1 | Local | $9.17 | $9.17 |
+| [Extension PCB](https://cart.jlcpcb.com/quote/gerberviewThree/?qs=8e8072a3ef514c828a688b015bcc38e2_1_0_1_0_0.html) | 1 | JLCPCB | $4.00 | $4.00 |
+| [USB-C Male Connector](https://www.aliexpress.com/item/1005009576996481.html) | 1 | AliExpress | $1.09 | $1.09 |
+| [USB-C Female Connector](https://www.aliexpress.com/item/1005010183133675.html) | 1 | AliExpress | $0.20 | $0.20 |
+| Estimated Shipping | 1 | — | — | $0.38 |
+| **Total** | | | | **$41.88** |
+
+*Prices are estimates in USD and may vary depending on availability and shipping.*
 # To-Do 
 - ~~Write the firmware for the e-reader~~
 
