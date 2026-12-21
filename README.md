@@ -36,12 +36,11 @@ The firmware flashed into the MC board translates .txt files into content, which
 | [Extension PCB](https://cart.jlcpcb.com/quote/gerberviewThree/?qs=8e8072a3ef514c828a688b015bcc38e2_1_0_1_0_0.html) | 1 | JLCPCB | $4.00 | $4.00 |
 | [USB-C Male Connector](https://www.aliexpress.com/item/1005009576996481.html) | 1 | AliExpress | $1.09 | $1.09 |
 | [USB-C Female Connector](https://www.aliexpress.com/item/1005010183133675.html) | 1 | AliExpress | $0.20 | $0.20 |
+| [Enclosure](www.printinglegion.com) | 1 | Printing legion | $3.00 | $3.00 |  
 | Estimated Shipping | 1 | — | — | $0.38 |
-| **Total** | | | | **$41.88** |
+| **Total** | | | | **$44.88** |
 
 *Prices are estimates in USD and may vary depending on availability and shipping.*
-# To-Do 
-- ~~Write the firmware for the e-reader~~
 
 # Future Goals
 - Anki support (It's going to take a lot of time.)
